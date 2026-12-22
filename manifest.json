@@ -1,0 +1,16 @@
+{
+  "name": "Badgespoof",
+  "description": "Badgespoof 1.9.9 \u2014 gametime games endless (pool-limited); variety 25k; hours 9e12; audit.",
+  "authors": [
+    {
+      "name": "aizen",
+      "id": "0"
+    }
+  ],
+  "main": "index.js",
+  "vendetta": {
+    "icon": "ic_games_24px"
+  },
+  "version": "1.9.9",
+  "hash": "8751c4f823b8dd9ac81dfbc924afe97f6775450201db7f5dc109ba717a4d3f41"
+}
